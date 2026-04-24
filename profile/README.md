@@ -28,7 +28,7 @@ This means anyone can build, audit, and run VanguardMod independently — but th
 
 ## Project status
 
-🚧 **Phase 0 — Foundation** (we are here)
+ **Phase 0 — Foundation** (we are here)
 
 We’re setting up the project: GitHub organization, build infrastructure, anti-cheat plugin interface, branding. Public alpha is targeted for Q4 2026, public beta with WolfGuard Tier 1 in 2027.
 
@@ -48,14 +48,13 @@ Reach out via Discord (link coming soon) or open a discussion on any of our publ
 
 ## Principles
 
-- **Competitive-first** — ESL/cup-tauglichkeit ist Kernziel, nicht Beiwerk
-- **Community-friendly** — Pub-Server bekommen Fun-Modes, Cosmetics und QoL
-- **Transparent (mod)** — Public repo, audit-fähig, GPL/MIT
-- **Closed-source (WolfGuard)** — Detection-Logic privat, sonst trainieren Cheater dagegen
-- **Multilingual** — DE / EN / FR / NL / PL / TR von Anfang an
-- **Federated** — Server-Owner können VanguardMod ohne WolfGuard nutzen
-- **Exclusive (WolfGuard)** — WolfGuard ist USP von VanguardMod, nicht für andere Mods
+- **Competitive-first** — ESL/cup suitability is the core objective, not an afterthought
+- **Community-friendly** — Pub servers get fun modes, cosmetics, and QoL
+- **Transparent (mod)** — Public repository, auditable, GPL
+- **Closed-source (WolfGuard)** — Detection logic must be private; otherwise, cheaters can train against it
+- **Federated** — Server owners can use VanguardMod without WolfGuard
+- **Exclusive (WolfGuard)** — WolfGuard is VanguardMod's unique selling point; it's not available for other mods
 
 -----
 
-**vanguardmod.com** *(coming soon)* · Built with ❤️ for the ET community
+**vanguardmod.com** *(coming soon)* · Built with  for the ET community
