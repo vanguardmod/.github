@@ -57,4 +57,4 @@ Reach out via Discord (link coming soon) or open a discussion on any of our publ
 
 -----
 
-**vanguardmod.com** · Built with <3 for the ET community
+**vanguardmod.com** · Built with ❤️ for the ET community
