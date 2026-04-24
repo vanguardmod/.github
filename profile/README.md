@@ -28,7 +28,7 @@ This means anyone can build, audit, and run VanguardMod independently — but th
 
 ## Project status
 
- **Phase 0 — Foundation** (we are here)
+**Phase 0 — Foundation** (we are here)
 
 We’re setting up the project: GitHub organization, build infrastructure, anti-cheat plugin interface, branding. Public alpha is targeted for Q4 2026, public beta with WolfGuard Tier 1 in 2027.
 
@@ -57,4 +57,4 @@ Reach out via Discord (link coming soon) or open a discussion on any of our publ
 
 -----
 
-**vanguardmod.com** *(coming soon)* · Built with  for the ET community
+**vanguardmod.com** · Built with <3 for the ET community
