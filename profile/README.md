@@ -14,7 +14,7 @@ VanguardMod bridges the gap between legacy community mods (NoQuarter, NitMod, Si
 
 ## Progress
 
-https://img.shields.io/badge/progress-95%5-green
+!https://img.shields.io/badge/progress-95%5-green
 
 ## Repositories
 
