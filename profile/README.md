@@ -12,6 +12,10 @@ VanguardMod bridges the gap between legacy community mods (NoQuarter, NitMod, Si
 - **Fun-modes as plugins** — Gun Game, LMS, Zombie, Trickjump, plus custom modes via Lua API
 - **WolfGuard anti-cheat** — exclusive server-side and ML-driven detection with a centralized, transparent global ban database
 
+## Progress
+
+https://img.shields.io/badge/progress-95%5-green
+
 ## Repositories
 
 - **[vanguard](https://github.com/vanguardmod/vanguard)** — the mod itself. Public, GPL/MIT-licensed. Compiles to a fully playable QVM with a null anti-cheat provider by default.
