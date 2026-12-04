@@ -12,29 +12,38 @@ VanguardMod bridges the gap between legacy community mods (NoQuarter, NitMod, Si
 - **Fun-modes as plugins** — Gun Game, LMS, Zombie, Trickjump, plus custom modes via Lua API
 - **WolfGuard anti-cheat** — exclusive server-side and ML-driven detection with a centralized, transparent global ban database
 
-## Progress
+## Status
 
-![Progress](https://img.shields.io/badge/Progress-5%25-green)
+![Mod release](https://img.shields.io/github/v/release/vanguardmod/vanguard?label=mod)
+![Manual](https://img.shields.io/github/v/release/vanguardmod/docs?label=manual)
+
+**Available today:** Cup Mode and Fun Mode (`vg_fun`) with double-jump, fast reload and tunable fall damage · reworked hitboxes and damage model · netcode profiles · the [manual](https://github.com/vanguardmod/docs/releases/latest) (PDF/HTML) · the server [config-builder](https://github.com/vanguardmod/server-tools) · public ban list, server list and leaderboards on the website (in staging).
+
+**In progress:** WolfGuard phase 1 (server-side signals and telemetry).
+
+**Planned:** everything else in the list above — the roadmap lives in the [docs repo](https://github.com/vanguardmod/docs).
 
 ## Repositories
 
-- **[vanguard](https://github.com/vanguardmod/vanguard)** — the mod itself. Public, GPL/MIT-licensed. Compiles to a fully playable QVM with a null anti-cheat provider by default.
-- **wolfguard** — the WolfGuard anti-cheat. Private, proprietary. Implements the AC plugin interface defined in the public repo. Available as a build flag for trusted server operators.
-- **[website](https://github.com/vanguardmod/website)** — vanguardmod.com / .gg — server browser, live match tracker, player stats, ban list, server-owner portal.
-- **[docs](https://github.com/vanguardmod/docs)** — server-admin documentation, mod configuration, scripting reference, contributor guides.
-- **[server-tools](https://github.com/vanguardmod/server-tools)** — helper scripts for server installation, monitoring, log management.
+- **[vanguard](https://github.com/vanguardmod/vanguard)** — the mod itself. Public, GPL-3.0 (like ETLegacy). Builds native modules (`.so`/`.dll`) for Linux and Windows plus a ready-to-use `.pk3`; works without WolfGuard.
+- **wolfguard** — the WolfGuard anti-cheat. Private. A separate judging service (game-server agent + backend), not linked into the mod.
+- **website** — [vanguardmod.com](https://vanguardmod.com): downloads, server list, leaderboards, player profiles, public ban list and appeals, issue tracker, admin portals. Private repo.
+- **[docs](https://github.com/vanguardmod/docs)** — the VanguardMod manual (server admins, cvars, commands, WolfGuard), released as PDF/HTML.
+- **[server-tools](https://github.com/vanguardmod/server-tools)** — tools for server operators, starting with the config-builder (GUI + CLI to generate and validate `server.cfg`).
 
 ## Architecture
 
-VanguardMod uses a plugin architecture for anti-cheat. The public mod compiles to a fully functional QVM with no anti-cheat enabled (`-DVANGUARD_AC_PROVIDER=null`). Server operators with access to WolfGuard can build a protected variant (`-DVANGUARD_AC_PROVIDER=wolfguard`) that links the closed-source anti-cheat module and connects to the global ban network.
+The mod is fully open source. It only **collects neutral signals** (aim, shots, hits, input timing, integrity checks) and **enforces verdicts** (kick, ban message with a `WG-XXXX-XXXX` ban id). The **judging** happens in WolfGuard, a separate closed service: clear-cut cases directly on the game server, statistical aim/trigger/wallhack analysis only in the vanguardmod.com backend — so the detection rules never leave our servers.
 
-This means anyone can build, audit, and run VanguardMod independently — but the WolfGuard ecosystem remains exclusive to verified servers participating in the ban-sharing network.
+Which judging mode a server uses is set centrally and delivered as a signed policy; a server running a modified build simply loses its "WolfGuard protected" status, its place in the official server list and its say in the shared ban list. Bans follow one five-tier model everywhere: observed → flagged → kick → temp ban → global ban.
+
+This means anyone can build, audit and run VanguardMod independently — but the WolfGuard ecosystem remains exclusive to verified servers participating in the ban-sharing network.
 
 ## Project status
 
-**Phase 0 — Foundation** (we are here)
+**Phase 1 — Playable mod & anti-cheat groundwork** (we are here)
 
-We’re setting up the project: GitHub organization, build infrastructure, anti-cheat plugin interface, branding. Public alpha is targeted for Q4 2026, public beta with WolfGuard Tier 1 in 2027.
+The foundation is done: build and release pipeline (Linux + Windows, pk3), Cup/Fun mode, manual, config-builder and the website with ban list and appeals. Now WolfGuard phase 1 is being built. Public alpha is targeted for Q4 2026, public beta with WolfGuard in 2027.
 
 See the full roadmap in the [docs repo](https://github.com/vanguardmod/docs).
 
@@ -42,19 +51,19 @@ See the full roadmap in the [docs repo](https://github.com/vanguardmod/docs).
 
 We’re looking for trusted developers, especially with experience in:
 
-- ETLegacy SDK / QVM mod development
+- ETLegacy SDK / mod development (C)
 - Network programming, antilag, prediction
 - UI/UX for in-game interfaces
 - Anti-cheat / heuristic detection / ML
 - Laravel / Filament for the website
 
-Reach out via Discord (link coming soon) or open a discussion on any of our public repos.
+Reach out on [Discord](https://discord.gg/umnM8wVrth) or open a discussion on any of our public repos.
 
 ## Principles
 
 - **Competitive-first** — ESL/cup suitability is the core objective, not an afterthought
 - **Community-friendly** — Pub servers get fun modes, cosmetics, and QoL
-- **Transparent (mod)** — Public repository, auditable, GPL
+- **Transparent (mod)** — Public repository, auditable, GPL-3.0
 - **Closed-source (WolfGuard)** — Detection logic must be private; otherwise, cheaters can train against it
 - **Federated** — Server owners can use VanguardMod without WolfGuard
 - **Exclusive (WolfGuard)** — WolfGuard is VanguardMod's unique selling point; it's not available for other mods
