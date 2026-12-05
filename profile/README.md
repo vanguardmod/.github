@@ -65,7 +65,7 @@ Reach out on [Discord](https://discord.gg/umnM8wVrth) or open a discussion on an
 **English:** Bug reports, ideas and pull requests are welcome in every
 public repository. Everyone follows our
 [Code of Conduct](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.md)
-([Deutsch](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.de.md)). Start with the
+([Deutsch](https://github.com/vanguardmod/.github/blob/main/translations/CODE_OF_CONDUCT.de.md)). Start with the
 [contributing guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md)
 (workflow, Conventional Commits, comments, changelog, English + German);
 each repository's `CONTRIBUTING.md` adds its build and test steps, and
@@ -75,7 +75,7 @@ public issue** — see [SECURITY.md](https://github.com/vanguardmod/.github/blob
 
 **Deutsch:** Bug-Reports, Ideen und Pull Requests sind in jedem
 öffentlichen Repository willkommen. Alle halten sich an unseren
-[Verhaltenskodex](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.de.md).
+[Verhaltenskodex](https://github.com/vanguardmod/.github/blob/main/translations/CODE_OF_CONDUCT.de.md).
 Fang mit dem
 [Leitfaden zum Mitmachen](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.de.md)
 an (Ablauf, Conventional Commits, Kommentare, Changelog, Englisch +

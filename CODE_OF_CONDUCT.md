@@ -1,4 +1,4 @@
-<!-- Contributor Covenant 2.1, unchanged except the reporting contact (owner decision 2026-12-05). Applies to all vanguardmod repositories, the Discord and vanguardmod.com community spaces. German version: CODE_OF_CONDUCT.de.md -->
+<!-- Contributor Covenant 2.1, unchanged except the reporting contact (owner decision 2026-12-05). Applies to all vanguardmod repositories, the Discord and vanguardmod.com community spaces. German version: translations/CODE_OF_CONDUCT.de.md (kept out of the root so GitHub shows the English file as the community code of conduct) -->
 # Contributor Covenant Code of Conduct
 
 ## Our Pledge

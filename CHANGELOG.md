@@ -12,7 +12,7 @@ is done, the section is renamed to the date.
 
 ### Added
 
-- `CODE_OF_CONDUCT.md` / `CODE_OF_CONDUCT.de.md`: Contributor Covenant 2.1
+- `CODE_OF_CONDUCT.md` / `translations/CODE_OF_CONDUCT.de.md`: Contributor Covenant 2.1
   (official German translation), reports via private message to wahke on
   the VanguardMod Discord; linked from CONTRIBUTING and the org profile.
 - Organisation-wide community defaults: `CONTRIBUTING.md` and

@@ -3,7 +3,7 @@
 **English:** [CONTRIBUTING.md](CONTRIBUTING.md)
 
 Danke, dass du helfen willst! Alle Beteiligten halten sich an unseren
-[Verhaltenskodex](CODE_OF_CONDUCT.de.md). Das ist der Leitfaden für die ganze
+[Verhaltenskodex](translations/CODE_OF_CONDUCT.de.md). Das ist der Leitfaden für die ganze
 Organisation. Er gilt für jedes öffentliche VanguardMod-Repository; hat
 ein Repository eine eigene `CONTRIBUTING.md`, ergänzt sie diese Regeln
 um Build- und Test-Schritte für genau dieses Repository.
