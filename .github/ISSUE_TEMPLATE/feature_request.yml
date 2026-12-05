@@ -1,0 +1,43 @@
+# Organisation-wide default feature request form (GitHub issue form).
+# Used by every public vanguardmod repository without its own
+# ISSUE_TEMPLATE folder. Bilingual EN + DE (owner rule), answers in
+# either language are fine.
+name: "Feature request / Idee"
+description: "Suggest a new feature or an improvement. / Schlag ein neues Feature oder eine Verbesserung vor."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please check the [roadmap](https://github.com/vanguardmod/docs/blob/main/ROADMAP.md) and existing issues first.
+        Danke für die Idee! Schau bitte zuerst in die [Roadmap](https://github.com/vanguardmod/docs/blob/main/ROADMAP.md) und die vorhandenen Issues.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Problem"
+      description: "What is missing or annoying today? Who is affected (players, server admins, cup organisers)? / Was fehlt oder stört heute? Wen betrifft es (Spieler, Server-Admins, Cup-Veranstalter)?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal / Vorschlag"
+      description: "How should it work? Cvars, commands, menus? / Wie soll es funktionieren? Cvars, Befehle, Menüs?"
+    validations:
+      required: true
+  # Cup vs fun matters for every gameplay feature in this mod: cup
+  # servers must stay competitive and unchanged by fun features.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Cup or fun mode? / Cup- oder Fun-Mode?"
+      options:
+        - "Cup mode / Cup-Mode"
+        - "Fun mode (vg_fun) / Fun-Mode (vg_fun)"
+        - "Both / Beides"
+        - "Not gameplay (tools, docs, website) / Kein Gameplay (Tools, Doku, Website)"
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives, other mods / Alternativen, andere Mods"
+      description: "Workarounds you use today, or how another mod does it (describe it, do not paste other mods' code). / Workarounds, die du heute nutzt, oder wie eine andere Mod es löst (beschreiben, keinen Code anderer Mods einfügen)."

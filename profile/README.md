@@ -60,6 +60,27 @@ We’re looking for trusted developers, especially with experience in:
 
 Reach out on [Discord](https://discord.gg/umnM8wVrth) or open a discussion on any of our public repos.
 
+## Contributing / Mitmachen
+
+**English:** Bug reports, ideas and pull requests are welcome in every
+public repository. Start with the
+[contributing guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md)
+(workflow, Conventional Commits, comments, changelog, English + German);
+each repository's `CONTRIBUTING.md` adds its build and test steps, and
+its `CHANGELOG.md` shows what changed. **Security problems and
+WolfGuard / anti-cheat bypasses: report them privately, never in a
+public issue** — see [SECURITY.md](https://github.com/vanguardmod/.github/blob/main/SECURITY.md).
+
+**Deutsch:** Bug-Reports, Ideen und Pull Requests sind in jedem
+öffentlichen Repository willkommen. Fang mit dem
+[Leitfaden zum Mitmachen](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.de.md)
+an (Ablauf, Conventional Commits, Kommentare, Changelog, Englisch +
+Deutsch); die `CONTRIBUTING.de.md` jedes Repositorys ergänzt Build- und
+Test-Schritte, seine `CHANGELOG.md` zeigt, was sich geändert hat.
+**Sicherheitslücken und WolfGuard-/Anti-Cheat-Umgehungen bitte privat
+melden, nie in einem öffentlichen Issue** — siehe
+[SECURITY.md](https://github.com/vanguardmod/.github/blob/main/SECURITY.md).
+
 ## Principles
 
 - **Competitive-first** — ESL/cup suitability is the core objective, not an afterthought

@@ -1,0 +1,93 @@
+# Organisation-wide default bug report form (GitHub issue form).
+# GitHub uses this for every public vanguardmod repository that has no
+# .github/ISSUE_TEMPLATE/ folder of its own. Wording is English + German
+# because the owner rule is "everything user-facing EN + DE"; reporters
+# may answer in either language.
+# Security problems and anti-cheat bypasses must NOT use this form; the
+# first checkbox and config.yml point them to SECURITY.md instead.
+name: "Bug report / Fehlerbericht"
+description: "Something does not work as described. / Etwas funktioniert nicht wie beschrieben."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! English or German is fine.
+        Danke für den Bericht! Deutsch oder Englisch, beides ist okay.
+
+        **Security problem or WolfGuard / anti-cheat bypass? Do not post it here.** Report it privately, see [SECURITY.md](https://github.com/vanguardmod/.github/blob/main/SECURITY.md).
+        **Sicherheitslücke oder WolfGuard-/Anti-Cheat-Umgehung? Nicht hier posten.** Melde sie privat, siehe [SECURITY.md](https://github.com/vanguardmod/.github/blob/main/SECURITY.md).
+  # Hard gate: keeps bypass reports out of the public tracker.
+  - type: checkboxes
+    id: not-security
+    attributes:
+      label: "Not a security issue / Keine Sicherheitslücke"
+      options:
+        - label: "This is not a security vulnerability or anti-cheat bypass. / Das ist keine Sicherheitslücke und keine Anti-Cheat-Umgehung."
+          required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened? / Was ist passiert?"
+      description: "Describe the problem. / Beschreib das Problem."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Schritte zum Nachstellen"
+      description: "Map, game mode, cvars, commands; the smaller the better. / Map, Spielmodus, Cvars, Befehle; je kürzer, desto besser."
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behaviour / Erwartetes Verhalten"
+    validations:
+      required: true
+  # Version is the first thing a maintainer needs: fixes only land in
+  # the latest release (see SECURITY.md "Supported versions").
+  - type: input
+    id: version
+    attributes:
+      label: "Version"
+      description: "e.g. VanguardMod v0.9.0, manual v0.6.1, config-builder 0.7.0 / z. B. VanguardMod v0.9.0, Handbuch v0.6.1, Config Builder 0.7.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform / Plattform"
+      multiple: true
+      options:
+        - "Linux x86_64"
+        - "Linux i386"
+        - "Linux ARM (aarch64 / armv7)"
+        - "Windows x64"
+        - "Windows x86"
+        - "macOS"
+        - "Other / Andere"
+        - "Not relevant / Nicht relevant"
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where does it happen? / Wo tritt es auf?"
+      options:
+        - "Client (game) / Client (Spiel)"
+        - "Server"
+        - "Both / Beides"
+        - "Manual or website / Handbuch oder Website"
+        - "Server tools / Server-Tools"
+        - "Other / Anderes"
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs, screenshots / Logs, Screenshots"
+      description: |
+        Console output, crash log, server.cfg excerpt. **Remove IP addresses, GUIDs, passwords and rcon passwords first.**
+        Konsolenausgabe, Crash-Log, Ausschnitt aus der server.cfg. **Entferne vorher IP-Adressen, GUIDs, Passwörter und rcon-Passwörter.**
+      render: text

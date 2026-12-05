@@ -1,0 +1,12 @@
+# Issue chooser configuration, organisation-wide default.
+# Blank issues stay allowed (small notes do not need a form), but the
+# contact links put the private security channel in front of everyone
+# before they write a public bug report about a bypass.
+blank_issues_enabled: true
+contact_links:
+  - name: "Security issue or anti-cheat bypass / Sicherheitslücke oder Anti-Cheat-Umgehung"
+    url: https://github.com/vanguardmod/.github/blob/main/SECURITY.md
+    about: "Report privately, never in a public issue. / Privat melden, nie in einem öffentlichen Issue."
+  - name: "Questions and help / Fragen und Hilfe (Discord)"
+    url: https://discord.gg/umnM8wVrth
+    about: "Ask the community on Discord. / Frag die Community auf Discord."
