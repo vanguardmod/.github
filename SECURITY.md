@@ -27,7 +27,8 @@ it is fixed.
    problems: [vanguardmod/vanguard](https://github.com/vanguardmod/vanguard/security))
    and choose **Report a vulnerability**. This creates a private
    GitHub security advisory that only you and the maintainers can see.
-2. If that button is not available, contact a maintainer on
+2. Or send an email to **security@vanguardmod.com**.
+3. If neither works for you, contact a maintainer on
    [Discord](https://discord.gg/umnM8wVrth) and ask for a private
    channel. Send only "I have a security report", **no details** in a
    public channel.
@@ -79,7 +80,8 @@ in die Hand, bevor es behoben ist.
    Anti-Cheat-Problemen: [vanguardmod/vanguard](https://github.com/vanguardmod/vanguard/security))
    und wähle **Report a vulnerability**. Das legt ein privates
    GitHub-Security-Advisory an, das nur du und die Maintainer sehen.
-2. Gibt es den Knopf nicht, schreib einen Maintainer auf
+2. Oder schick eine E-Mail an **security@vanguardmod.com**.
+3. Geht beides nicht, schreib einen Maintainer auf
    [Discord](https://discord.gg/umnM8wVrth) an und bitte um einen
    privaten Kanal. Schreib nur „Ich habe eine Sicherheitsmeldung“,
    **keine Details** in einem öffentlichen Kanal.

@@ -12,6 +12,7 @@ is done, the section is renamed to the date.
 
 ### Added
 
+- `SECURITY.md` (EN+DE): security@vanguardmod.com as a second private reporting channel (mailbox created 2026-12-05).
 - `CODE_OF_CONDUCT.md` / `translations/CODE_OF_CONDUCT.de.md`: Contributor Covenant 2.1
   (official German translation), reports via private message to wahke on
   the VanguardMod Discord; linked from CONTRIBUTING and the org profile.
