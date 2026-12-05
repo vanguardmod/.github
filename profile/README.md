@@ -30,6 +30,7 @@ VanguardMod bridges the gap between legacy community mods (NoQuarter, NitMod, Si
 - **website** — [vanguardmod.com](https://vanguardmod.com): downloads, server list, leaderboards, player profiles, public ban list and appeals, issue tracker, admin portals. Private repo.
 - **[docs](https://github.com/vanguardmod/docs)** — the VanguardMod manual (server admins, cvars, commands, WolfGuard), released as PDF/HTML.
 - **[server-tools](https://github.com/vanguardmod/server-tools)** — tools for server operators, starting with the config-builder (GUI + CLI to generate and validate `server.cfg`).
+- **[media](https://github.com/vanguardmod/media)** — screenshots and media of VanguardMod (hitboxes, fun modes, menus, config-builder), used by the manual and the website.
 
 ## Architecture
 
