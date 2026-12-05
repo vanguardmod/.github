@@ -63,7 +63,9 @@ Reach out on [Discord](https://discord.gg/umnM8wVrth) or open a discussion on an
 ## Contributing / Mitmachen
 
 **English:** Bug reports, ideas and pull requests are welcome in every
-public repository. Start with the
+public repository. Everyone follows our
+[Code of Conduct](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.md)
+([Deutsch](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.de.md)). Start with the
 [contributing guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md)
 (workflow, Conventional Commits, comments, changelog, English + German);
 each repository's `CONTRIBUTING.md` adds its build and test steps, and
@@ -72,7 +74,9 @@ WolfGuard / anti-cheat bypasses: report them privately, never in a
 public issue** — see [SECURITY.md](https://github.com/vanguardmod/.github/blob/main/SECURITY.md).
 
 **Deutsch:** Bug-Reports, Ideen und Pull Requests sind in jedem
-öffentlichen Repository willkommen. Fang mit dem
+öffentlichen Repository willkommen. Alle halten sich an unseren
+[Verhaltenskodex](https://github.com/vanguardmod/.github/blob/main/CODE_OF_CONDUCT.de.md).
+Fang mit dem
 [Leitfaden zum Mitmachen](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.de.md)
 an (Ablauf, Conventional Commits, Kommentare, Changelog, Englisch +
 Deutsch); die `CONTRIBUTING.de.md` jedes Repositorys ergänzt Build- und

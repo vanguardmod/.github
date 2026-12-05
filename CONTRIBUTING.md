@@ -2,7 +2,8 @@
 
 **Deutsch:** [CONTRIBUTING.de.md](CONTRIBUTING.de.md)
 
-Thanks for wanting to help! This is the organisation-wide guide. It
+Thanks for wanting to help! Everyone taking part follows our
+[Code of Conduct](CODE_OF_CONDUCT.md). This is the organisation-wide guide. It
 applies to every public VanguardMod repository; a repository that has
 its own `CONTRIBUTING.md` adds build and test steps for that repository
 on top of these rules.
